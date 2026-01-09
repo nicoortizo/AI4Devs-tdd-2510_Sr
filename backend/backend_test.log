@@ -1,0 +1,31 @@
+﻿
+> backend@1.0.0 test
+> jest src/domain/tests/Candidate.test.ts
+
+  console.log
+    Error: Record to update not found.
+        at C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\src\domain\tests\Candidate.test.ts:139:27
+        at step (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\src\domain\tests\Candidate.test.ts:59:23)
+        at Object.next (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\src\domain\tests\Candidate.test.ts:40:53)
+        at C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\src\domain\tests\Candidate.test.ts:34:71
+        at new Promise (<anonymous>)
+        at Object.<anonymous>.__awaiter (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\src\domain\tests\Candidate.test.ts:30:12)
+        at Object.<anonymous> (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\src\domain\tests\Candidate.test.ts:130:88)
+        at Promise.then.completed (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\utils.js:298:28)
+        at new Promise (<anonymous>)
+        at callAsyncCircusFn (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\utils.js:231:10)
+        at _callCircusTest (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\run.js:316:40)
+        at _runTest (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\run.js:252:3)
+        at _runTestsForDescribeBlock (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\run.js:126:9)
+        at _runTestsForDescribeBlock (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\run.js:121:9)
+        at _runTestsForDescribeBlock (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\run.js:121:9)
+        at run (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\run.js:71:3)
+        at runAndTransformResultsToJestFormat (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapterInit.js:122:21)
+        at jestAdapter (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-circus\build\legacy-code-todo-rewrite\jestAdapter.js:79:19)
+        at runTestInternal (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-runner\build\runTest.js:367:16)
+        at runTest (C:\Users\Nico\workspace\ai4devs\AI4Devs-tdd-2510_Sr\backend\node_modules\jest-runner\build\runTest.js:444:34) {
+      code: 'P2025'
+    }
+
+      at Candidate.<anonymous> (src/domain/models/Candidate.ts:84:25)
+
